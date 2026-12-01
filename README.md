@@ -80,11 +80,11 @@ Kael finalmente llega al corazón de la estación. El Núcleo Cromático está a
 
 | Sector   | Núcleos requeridos | Drones |
 
-| Sector 1 | 3 | 2 |
-| Sector 2 | 4 | 3 |
-| Sector 3 | 5 | 4 |
-| Sector 4 | 6 | 5 |
-| Sector 5 | 7 | 6 |
+| Sector 1 | 3 |
+| Sector 2 | 4 |
+| Sector 3 | 5 |
+| Sector 4 | 6 |
+| Sector 5 | 7 |
 
 A medida que Kael avanza, aumenta la cantidad de núcleos que debe recuperar, se incrementa la cantidad de drones centinela y se eleva progresivamente la velocidad de los enemigos.
 
