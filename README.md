@@ -30,7 +30,7 @@ Kael deberá explorar los cinco sectores, recuperar los núcleos de energía dis
 ## Controles
 
 | Acción |
-|---|---|
+
 | Arriba | W |
 | Abajo | S |
 | Izquierda | A |
